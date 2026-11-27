@@ -17,3 +17,5 @@ BFS9000 is a bigger, more loaded take on Sofle, RP2040-powered — go big or go 
 BFS9000 was contributed by [Jesús Guillén](https://github.com/jguillen-lab).
 
 [Build guide, BOM and full documentation are available here](https://github.com/jguillen-lab/BFS9000/wiki).
+
+Source files, firmware releases and updates: [jguillen-lab/BFS9000](https://github.com/jguillen-lab/BFS9000).
