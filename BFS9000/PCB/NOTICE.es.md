@@ -1,59 +1,70 @@
-# Avisos y atribuciÛn
+# Avisos y atribuci√≥n
 
-Este proyecto de hardware contiene trabajo original de BFS9000, adem·s de ficheros, ideas, referencias o trabajo derivado de otros proyectos de teclados open-source y librerÌas de componentes.
+Este proyecto de hardware contiene trabajo original de BFS9000, adem√°s de ficheros, ideas, referencias o trabajo derivado de otros proyectos de teclados open-source y librer√≠as de componentes.
 
 ## BFS9000
 
 - Proyecto: BFS9000
 - Repositorio: https://github.com/jguillen-lab/BFS9000
 - Copyright: 2026 jguillen-lab
-- Licencia: MIT, salvo que se indique lo contrario en un fichero o directorio m·s especÌfico.
+- Licencia: MIT, salvo que se indique lo contrario en un fichero o directorio m√°s espec√≠fico.
 
 ## Sofle / SofleKeyboard
 
-BFS9000 est· basado en la familia de teclados Sofle.
+BFS9000 est√° basado en la familia de teclados Sofle.
 
 - Proyecto: SofleKeyboard
-- Autor original: Josef AdamcÌk
+- Autor original: Josef Adamƒç√≠k
 - Repositorio: https://github.com/josefadamcik/SofleKeyboard
 - Licencia de hardware: MIT
 
 ## Sofle-Pico
 
-Varios recursos de hardware, ideas de distribuciÛn, recursos de KiCad, huellas y referencias a modelos 3D de este directorio est·n basados en, copiados de o derivados de Sofle-Pico.
+Varios recursos de hardware, ideas de distribuci√≥n, recursos de KiCad, huellas y referencias a modelos 3D de este directorio est√°n basados en, copiados de o derivados de Sofle-Pico.
 
 - Proyecto: Sofle-Pico
-- Autor / mantenedor: JellyTitan
+- Autor / mantenedor: JellyTitan (Ryan Neff)
 - Repositorio: https://github.com/JellyTitan/Sofle-Pico
-- Web / documentaciÛn: https://www.soflepico.com/
+- Web / documentaci√≥n: https://www.soflepico.com/
 - Licencia: MIT
 
 ## BFO-9000 / Keebio
 
-El concepto de BFS9000 tambiÈn toma inspiraciÛn de distribuciÛn del BFO-9000.
+El concepto de BFS9000 tambi√©n toma inspiraci√≥n de distribuci√≥n del BFO-9000.
 
 - Proyecto: BFO-9000
 - Autor / proveedor: Keebio
-- DocumentaciÛn: https://docs.keeb.io/bfo-9000-build-guide
+- Documentaci√≥n: https://docs.keeb.io/bfo-9000-build-guide
 - Repositorio PCB: https://github.com/keebio/bfo9000-pcb
 - Licencia: MIT
 
-## LibrerÌas KiCad y huellas generadas
+## Avisos MIT de proyectos de origen
 
-Algunos sÌmbolos, huellas, referencias a modelos 3D y geometrÌa generada est·n basados en convenciones de librerÌas KiCad, librerÌas est·ndar de KiCad o salida del generador de huellas de KiCad.
+Sofle-Pico, SofleKeyboard y los proyectos de los que derivan se distribuyen bajo la licencia MIT, con los mismos t√©rminos que [LICENSE](LICENSE). Sus avisos de copyright se conservan aqu√≠, como exige la licencia:
+
+- Sofle-Pico ‚Äî Copyright (c) 2023 Ryan Neff ‚Äî https://github.com/JellyTitan/Sofle-Pico
+- SofleKeyboard ‚Äî Copyright (c) 2019 Josef Adamƒç√≠k ‚Äî https://github.com/josefadamcik/SofleKeyboard
+- Lily58 ‚Äî Copyright (c) 2018 Naoki Katahira ‚Äî https://github.com/kata0510/Lily58
+- Helix ‚Äî Copyright (c) 2018 MakotoKurauchi ‚Äî https://github.com/MakotoKurauchi/helix
+- crkbd ‚Äî Copyright (c) 2018 foostan ‚Äî https://github.com/foostan/crkbd
+- Ergo42 ‚Äî Copyright (c) 2017 Biacco42 ‚Äî https://github.com/Biacco42/Ergo42
+
+## Librer√≠as KiCad y huellas generadas
+
+Algunos s√≠mbolos, huellas, referencias a modelos 3D y geometr√≠a generada est√°n basados en convenciones de librer√≠as KiCad, librer√≠as est√°ndar de KiCad o salida del generador de huellas de KiCad.
 
 - Proyecto: KiCad Libraries
 - Web: https://www.kicad.org/libraries/
 - Repositorio: https://gitlab.com/kicad/libraries
-- Licencia: licencia de librerÌas KiCad / tÈrminos aplicables de las librerÌas KiCad
+- Licencia: licencia de librer√≠as KiCad / t√©rminos aplicables de las librer√≠as KiCad
 
 ## Referencias a componentes y proveedores
 
-Las referencias a Cherry MX, Kailh, SK6803 / SK6812, Raspberry Pi Pico, SSD1306, Pimoroni y otros nombres de componentes se usan ˙nicamente para identificar piezas compatibles, huellas, modelos o n˙meros de pieza de fabricante. Las marcas comerciales siguen siendo propiedad de sus respectivos titulares.
+Las referencias a Cherry MX, Kailh, SK6803 / SK6812, Raspberry Pi Pico, SSD1306, Pimoroni y otros nombres de componentes se usan √∫nicamente para identificar piezas compatibles, huellas, modelos o n√∫meros de pieza de fabricante. Las marcas comerciales siguen siendo propiedad de sus respectivos titulares.
 
 ## Notas
 
-Este aviso pretende conservar la atribuciÛn de proyectos upstream y recursos de terceros. Si un fichero de este directorio tiene un aviso de licencia o atribuciÛn m·s especÌfico, ese aviso prevalece para ese fichero.
+Este aviso pretende conservar la atribuci√≥n de proyectos upstream y recursos de terceros. Si un fichero de este directorio tiene un aviso de licencia o atribuci√≥n m√°s espec√≠fico, ese aviso prevalece para ese fichero.
 
-> Esta traducciÛn se ofrece como referencia. En caso de duda o conflicto, prevalece el texto
-> original en inglÈs incluido en [NOTICE.md](NOTICE.md).
+> Esta traducci√≥n se ofrece como referencia. En caso de duda o conflicto, prevalece el texto
+> original en ingl√©s incluido en [NOTICE.md](NOTICE.md).
